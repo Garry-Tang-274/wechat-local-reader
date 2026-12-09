@@ -1,0 +1,11 @@
+# Local build products, virtual environments and user data are not source.
+build/
+out/
+node_modules/
+__pycache__/
+*.pyc
+*.db*
+*.log
+*.env
+*.bin
+test-profile-*/

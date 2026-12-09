@@ -1,0 +1,2 @@
+Runtime notices: see node/LICENSE for Node.js and bundled libraries, python/LICENSE.txt for CPython, python/site-packages/*dist-info for wheel notices, node_modules/* for npm licenses, and vendor/weflow/LICENSE for the upstream reader. Additional notices here cover SQLCipher and its crypto dependency. Codex is downloaded from the OpenAI npm registry package separately, not redistributed in the setup EXE. See https://github.com/openai/codex for its Apache-2.0 license and notices.
+

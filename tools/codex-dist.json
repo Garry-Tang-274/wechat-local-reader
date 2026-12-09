@@ -1,0 +1,19 @@
+{
+  "shasum": "b9d63532a8cb0e113625c3c9ed0f14b669f50e87",
+  "tarball": "https://registry.npmjs.org/@openai/codex/-/codex-0.144.5-win32-x64.tgz",
+  "fileCount": 8,
+  "integrity": "sha512-DnsSTlnnzleTxvLwIGnBitKInscxn2I7qASqosS8Fv+qysBygd+ZiBn/SQsRCgQ28PAlsNzmd3Gf3ZTecolAmg==",
+  "signatures": [
+    {
+      "sig": "MEUCIHpM/M2yXpAN4W+YL2jqKqhF9MOPQk5BnWGLmqEUNpyVAiEA8x1YLI/3YXek86CcuvES0aTl5mHzJsvs9s2yiYNNpnw=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+    }
+  ],
+  "attestations": {
+    "url": "https://registry.npmjs.org/-/npm/v1/attestations/@openai%2fcodex@0.144.5-win32-x64",
+    "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+    }
+  },
+  "unpackedSize": 409150100
+}
